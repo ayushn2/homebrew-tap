@@ -4,21 +4,21 @@ class Coalesce < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/ayushn2/coalesce-releases/releases/download/v0.1.19/coalesce-node-darwin-arm64"
-      sha256 "d526c9309f7df115b99c751e3e6d37db44796e7c1421de13b127b6b4842844ca"
+      url "https://github.com/ayushn2/coalesce-releases/releases/download/v0.1.20/coalesce-node-darwin-arm64"
+      sha256 "536460e3186659d86b18fd6aff95210b8564d1eebc96517154ed0f70a1367a01"
     else
-      url "https://github.com/ayushn2/coalesce-releases/releases/download/v0.1.19/coalesce-node-darwin-amd64"
-      sha256 "fa136ca0df0bcbddd2db0cb9c492bea4630ae41d81eeb225788e83ed90ce8122"
+      url "https://github.com/ayushn2/coalesce-releases/releases/download/v0.1.20/coalesce-node-darwin-amd64"
+      sha256 "8be19ffc3821ef6a4a07982085ca6c9cd3766d7090e83992273d09a49cddff8a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/ayushn2/coalesce-releases/releases/download/v0.1.19/coalesce-node-linux-arm64"
-      sha256 "21c9d84a92489ef949641bf12589db32f8e7a97ef091f136645a057a706e112d"
+      url "https://github.com/ayushn2/coalesce-releases/releases/download/v0.1.20/coalesce-node-linux-arm64"
+      sha256 "aee42357c59ba669e50ae613540840a8e490983507b5012d657d499e48d9406b"
     else
-      url "https://github.com/ayushn2/coalesce-releases/releases/download/v0.1.19/coalesce-node-linux-amd64"
-      sha256 "e0a66a4ae668abfbed3f03ec95429b6d264221e45dfb87622f244817a131c93e"
+      url "https://github.com/ayushn2/coalesce-releases/releases/download/v0.1.20/coalesce-node-linux-amd64"
+      sha256 "4027af4bdf9f72001638cf94426b7c00ad3b34915451539f6ae3e77d8e21fee6"
     end
   end
 
